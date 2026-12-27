@@ -1,0 +1,388 @@
+COUNTERFLAME.dylib:
+Contents of (__DATA_CONST,__objc_classlist) section
+0000000000019750 0x1d298
+           isa 0x1d270
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+         cache 0x0
+        vtable 0x0
+          data 0x1c730 (struct class_ro_t *)
+                    flags 0x90
+            instanceStart 8
+             instanceSize 8
+                 reserved 0x0
+               ivarLayout 0x0
+                     name 0x17665 CF9LicenseTransport
+              baseMethods 0x13f28 (struct method_list_t *)
+		   entsize 12 (relative) 
+		     count 2
+		      name 0x8bd0 (0x1cb00) URLSession:didReceiveChallenge:completionHandler:
+		     types 0x385c (0x17790) v40@0:8@16@24@?32
+		       imp 0xffff28e8 (0x6820)
+		      name 0x8bbc (0x1caf8) URLSession:task:willPerformHTTPRedirection:newRequest:completionHandler:
+		     types 0x3916 (0x17856) v56@0:8@16@24@32@40@?48
+		       imp 0xffff2d60 (0x6ca4)
+            baseProtocols 0x1c688
+                      count 1
+		      list[0] 0x1d478 (struct protocol_t *)
+			      isa 0x0
+			     name 0x17679 NSURLSessionTaskDelegate
+			protocols 0x1c548
+		  instanceMethods 0x0 (struct method_list_t *)
+		     classMethods 0x0 (struct method_list_t *)
+	  optionalInstanceMethods 0x1c560
+	     optionalClassMethods 0x0
+	       instanceProperties 0x0
+                    ivars 0x0
+           weakIvarLayout 0x0
+           baseProperties 0x1c6e8
+                    entsize 16
+                      count 4
+			     name 0x1562e hash
+			attributes 0x1565b TQ,R
+			     name 0x15633 superclass
+			attributes 0x15660 T#,R
+			     name 0x1563e description
+			attributes 0x15665 T@"NSString",R,C
+			     name 0x1564a debugDescription
+			attributes 0x15665 T@"NSString",R,C
+Meta Class
+           isa 0x0
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+         cache 0x0
+        vtable 0x0
+          data 0x1c6a0 (struct class_ro_t *)
+                    flags 0x91 RO_META
+            instanceStart 40
+             instanceSize 40
+                 reserved 0x0
+               ivarLayout 0x0
+                     name 0x17665 CF9LicenseTransport
+              baseMethods 0x0 (struct method_list_t *)
+            baseProtocols 0x1c688
+                      count 1
+		      list[0] 0x1d478 (struct protocol_t *)
+			      isa 0x0
+			     name 0x17679 NSURLSessionTaskDelegate
+			protocols 0x1c548
+		  instanceMethods 0x0 (struct method_list_t *)
+		     classMethods 0x0 (struct method_list_t *)
+	  optionalInstanceMethods 0x1c560
+	     optionalClassMethods 0x0
+	       instanceProperties 0x0
+                    ivars 0x0
+           weakIvarLayout 0x0
+           baseProperties 0x0
+0000000000019758 0x1d2e8
+           isa 0x1d2c0
+    superclass 0x0 _OBJC_CLASS_$_UIView
+         cache 0x0
+        vtable 0x0
+          data 0x1c7c0 (struct class_ro_t *)
+                    flags 0x90
+            instanceStart 8
+             instanceSize 8
+                 reserved 0x0
+               ivarLayout 0x0
+                     name 0x176b0 CF8Canvas
+              baseMethods 0x13d90 (struct method_list_t *)
+		   entsize 12 (relative) 
+		     count 1
+		      name 0x8d58 (0x1caf0) drawRect:
+		     types 0x3d5a (0x17af6) v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+		       imp 0xffff2f4c (0x6cec)
+            baseProtocols 0x0
+                    ivars 0x0
+           weakIvarLayout 0x0
+           baseProperties 0x0
+Meta Class
+           isa 0x0
+    superclass 0x0 _OBJC_METACLASS_$_UIView
+         cache 0x0
+        vtable 0x0
+          data 0x1c778 (struct class_ro_t *)
+                    flags 0x91 RO_META
+            instanceStart 40
+             instanceSize 40
+                 reserved 0x0
+               ivarLayout 0x0
+                     name 0x176b0 CF8Canvas
+              baseMethods 0x0 (struct method_list_t *)
+            baseProtocols 0x0
+                    ivars 0x0
+           weakIvarLayout 0x0
+           baseProperties 0x0
+0000000000019760 0x1d338
+           isa 0x1d310
+    superclass 0x0 _OBJC_CLASS_$_UIView
+         cache 0x0
+        vtable 0x0
+          data 0x1c850 (struct class_ro_t *)
+                    flags 0x90
+            instanceStart 8
+             instanceSize 8
+                 reserved 0x0
+               ivarLayout 0x0
+                     name 0x176ba CF8Container
+              baseMethods 0x13da8 (struct method_list_t *)
+		   entsize 12 (relative) 
+		     count 1
+		      name 0x8e18 (0x1cbc8) pointInside:withEvent:
+		     types 0x3d6c (0x17b20) B40@0:8{CGPoint=dd}16@32
+		       imp 0xffff3998 (0x7750)
+            baseProtocols 0x0
+                    ivars 0x0
+           weakIvarLayout 0x0
+           baseProperties 0x0
+Meta Class
+           isa 0x0
+    superclass 0x0 _OBJC_METACLASS_$_UIView
+         cache 0x0
+        vtable 0x0
+          data 0x1c808 (struct class_ro_t *)
+                    flags 0x91 RO_META
+            instanceStart 40
+             instanceSize 40
+                 reserved 0x0
+               ivarLayout 0x0
+                     name 0x176ba CF8Container
+              baseMethods 0x0 (struct method_list_t *)
+            baseProtocols 0x0
+                    ivars 0x0
+           weakIvarLayout 0x0
+           baseProperties 0x0
+0000000000019768 0x1d388
+           isa 0x1d360
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+         cache 0x0
+        vtable 0x0
+          data 0x1caa0 (struct class_ro_t *)
+                    flags 0x194 RO_HAS_CXX_STRUCTORS
+            instanceStart 8
+             instanceSize 80
+                 reserved 0x0
+               ivarLayout 0x176d2
+                layout map: 0x07 
+                     name 0x176c7 CF8Overlay
+              baseMethods 0x13dc0 (struct method_list_t *)
+		   entsize 12 (relative) 
+		     count 29
+		      name 0x8fd0 (0x1cd98) switchRow:tag:value:
+		     types 0x3d6d (0x17b39) @36@0:8@16q24B32
+		       imp 0xffff3b6c (0x793c)
+		      name 0x8ffc (0x1cdd0) sliderRow:tag:value:min:max:
+		     types 0x3d72 (0x17b4a) @44@0:8@16q24f32f36f40
+		       imp 0xffff3e2c (0x7c08)
+		      name 0x9338 (0x1d118) install:
+		     types 0x39be (0x177a2) v24@0:8@16
+		       imp 0xffff4104 (0x7eec)
+		      name 0x8fa4 (0x1cd90) license
+		     types 0x3d71 (0x17b61) v16@0:8
+		       imp 0xffff5f58 (0x9d4c)
+		      name 0x9020 (0x1ce18) toggle
+		     types 0x3d65 (0x17b61) v16@0:8
+		       imp 0xffff6334 (0xa134)
+		      name 0x901c (0x1ce20) drag:
+		     types 0x399a (0x177a2) v24@0:8@16
+		       imp 0xffff6398 (0xa1a4)
+		      name 0x8e08 (0x1cc18) changed:
+		     types 0x398e (0x177a2) v24@0:8@16
+		       imp 0xffff6788 (0xa5a0)
+		      name 0x8e44 (0x1cc60) slider:
+		     types 0x3982 (0x177a2) v24@0:8@16
+		       imp 0xffff68e4 (0xa708)
+		      name 0x8f98 (0x1cdc0) segment:
+		     types 0x3976 (0x177a2) v24@0:8@16
+		       imp 0xffff698c (0xa7bc)
+		      name 0x9004 (0x1ce38) frame:
+		     types 0x396a (0x177a2) v24@0:8@16
+		       imp 0xffff6a08 (0xa844)
+		      name 0x8e30 (0x1cc70) container
+		     types 0x38a4 (0x176e8) @16@0:8
+		       imp 0xffff8768 (0xc5b0)
+		      name 0x8e1c (0x1cc68) setContainer:
+		     types 0x3952 (0x177a2) v24@0:8@16
+		       imp 0xffff8764 (0xc5b8)
+		      name 0x8e40 (0x1cc98) canvas
+		     types 0x388c (0x176e8) @16@0:8
+		       imp 0xffff8764 (0xc5c4)
+		      name 0x8e2c (0x1cc90) setCanvas:
+		     types 0x393a (0x177a2) v24@0:8@16
+		       imp 0xffff8760 (0xc5cc)
+		      name 0x8e48 (0x1ccb8) panel
+		     types 0x3874 (0x176e8) @16@0:8
+		       imp 0xffff8760 (0xc5d8)
+		      name 0x8e34 (0x1ccb0) setPanel:
+		     types 0x3922 (0x177a2) v24@0:8@16
+		       imp 0xffff875c (0xc5e0)
+		      name 0x8f70 (0x1cdf8) button
+		     types 0x385c (0x176e8) @16@0:8
+		       imp 0xffff875c (0xc5ec)
+		      name 0x8f5c (0x1cdf0) setButton:
+		     types 0x390a (0x177a2) v24@0:8@16
+		       imp 0xffff8758 (0xc5f4)
+		      name 0x8f48 (0x1cde8) diagnostics
+		     types 0x3844 (0x176e8) @16@0:8
+		       imp 0xffff8758 (0xc600)
+		      name 0x8f34 (0x1cde0) setDiagnostics:
+		     types 0x38f2 (0x177a2) v24@0:8@16
+		       imp 0xffff8754 (0xc608)
+		      name 0x8eb8 (0x1cd70) authStatus
+		     types 0x382c (0x176e8) @16@0:8
+		       imp 0xffff8754 (0xc614)
+		      name 0x8ea4 (0x1cd68) setAuthStatus:
+		     types 0x38da (0x177a2) v24@0:8@16
+		       imp 0xffff8750 (0xc61c)
+		      name 0x8f80 (0x1ce50) link
+		     types 0x3814 (0x176e8) @16@0:8
+		       imp 0xffff8750 (0xc628)
+		      name 0x8f6c (0x1ce48) setLink:
+		     types 0x38c2 (0x177a2) v24@0:8@16
+		       imp 0xffff874c (0xc630)
+		      name 0x8fe8 (0x1ced0) lastTime
+		     types 0x3c7d (0x17b69) d16@0:8
+		       imp 0xffff874c (0xc63c)
+		      name 0x8fcc (0x1cec0) setLastTime:
+		     types 0x3c79 (0x17b71) v24@0:8d16
+		       imp 0xffff8748 (0xc644)
+		      name 0x8fe0 (0x1cee0) lastStatus
+		     types 0x3c65 (0x17b69) d16@0:8
+		       imp 0xffff8744 (0xc64c)
+		      name 0x8fdc (0x1cee8) setLastStatus:
+		     types 0x3c61 (0x17b71) v24@0:8d16
+		       imp 0xffff8740 (0xc654)
+		      name 0x8bd0 (0x1cae8) .cxx_destruct
+		     types 0x3c45 (0x17b61) v16@0:8
+		       imp 0xffff873c (0xc65c)
+            baseProtocols 0x0
+                    ivars 0x1c8e0
+                    entsize 32
+                      count 9
+			   offset 0x1d248 68719476744
+			     name 0x1604e _container
+			     type 0x17b7c @"CF8Container"
+			alignment 3
+			     size 8
+			   offset 0x1d24c 103079215120
+			     name 0x16059 _canvas
+			     type 0x17b8c @"CF8Canvas"
+			alignment 3
+			     size 8
+			   offset 0x1d250 137438953496
+			     name 0x16061 _panel
+			     type 0x17b99 @"UIView"
+			alignment 3
+			     size 8
+			   offset 0x1d254 171798691872
+			     name 0x16068 _button
+			     type 0x17ba3 @"UIButton"
+			alignment 3
+			     size 8
+			   offset 0x1d258 206158430248
+			     name 0x16070 _diagnostics
+			     type 0x17baf @"UILabel"
+			alignment 3
+			     size 8
+			   offset 0x1d25c 240518168624
+			     name 0x1607d _authStatus
+			     type 0x17baf @"UILabel"
+			alignment 3
+			     size 8
+			   offset 0x1d260 274877907000
+			     name 0x16089 _link
+			     type 0x17bba @"CADisplayLink"
+			alignment 3
+			     size 8
+			   offset 0x1d264 309237645376
+			     name 0x1608f _lastTime
+			     type 0x17bcb d
+			alignment 3
+			     size 8
+			   offset 0x1d268 72
+			     name 0x16099 _lastStatus
+			     type 0x17bcb d
+			alignment 3
+			     size 8
+           weakIvarLayout 0x0
+           baseProperties 0x1ca08
+                    entsize 16
+                      count 9
+			     name 0x15b2e container
+			attributes 0x160a5 T@"CF8Container",&,N,V_container
+			     name 0x15b77 canvas
+			attributes 0x160c6 T@"CF8Canvas",&,N,V_canvas
+			     name 0x15bae panel
+			attributes 0x160e1 T@"UIView",&,N,V_panel
+			     name 0x15e63 button
+			attributes 0x160f8 T@"UIButton",&,N,V_button
+			     name 0x15e4c diagnostics
+			attributes 0x16112 T@"UILabel",&,N,V_diagnostics
+			     name 0x15d20 authStatus
+			attributes 0x16130 T@"UILabel",&,N,V_authStatus
+			     name 0x15f0d link
+			attributes 0x1614d T@"CADisplayLink",&,N,V_link
+			     name 0x16004 lastTime
+			attributes 0x1616a Td,N,V_lastTime
+			     name 0x1601d lastStatus
+			attributes 0x1617a Td,N,V_lastStatus
+Meta Class
+           isa 0x0
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+         cache 0x0
+        vtable 0x0
+          data 0x1c898 (struct class_ro_t *)
+                    flags 0x195 RO_META RO_HAS_CXX_STRUCTORS
+            instanceStart 40
+             instanceSize 40
+                 reserved 0x0
+               ivarLayout 0x0
+                     name 0x176c7 CF8Overlay
+              baseMethods 0x0 (struct method_list_t *)
+            baseProtocols 0x0
+                    ivars 0x0
+           weakIvarLayout 0x0
+           baseProperties 0x0
+Contents of (__DATA,__objc_classrefs) section
+000000000001d120 0x0 _OBJC_CLASS_$_NSURL
+000000000001d128 0x0 _OBJC_CLASS_$_NSURLCredential
+000000000001d130 0x0 _OBJC_CLASS_$_UIColor
+000000000001d138 0x0 _OBJC_CLASS_$_UIFont
+000000000001d140 0x0 _OBJC_CLASS_$_NSDictionary
+000000000001d148 0x0 _OBJC_CLASS_$_NSString
+000000000001d150 0x0 _OBJC_CLASS_$_UIView
+000000000001d158 0x0 _OBJC_CLASS_$_UILabel
+000000000001d160 0x0 _OBJC_CLASS_$_UISwitch
+000000000001d168 0x0 _OBJC_CLASS_$_UISlider
+000000000001d170 0x1d338
+000000000001d178 0x1d2e8
+000000000001d180 0x0 _OBJC_CLASS_$_UIScrollView
+000000000001d188 0x0 _OBJC_CLASS_$_UIStackView
+000000000001d190 0x0 _OBJC_CLASS_$_NSLayoutConstraint
+000000000001d198 0x0 _OBJC_CLASS_$_NSArray
+000000000001d1a0 0x0 _OBJC_CLASS_$_UIButton
+000000000001d1a8 0x0 _OBJC_CLASS_$_UISegmentedControl
+000000000001d1b0 0x0 _OBJC_CLASS_$_UIPanGestureRecognizer
+000000000001d1b8 0x0 _OBJC_CLASS_$_CADisplayLink
+000000000001d1c0 0x0 _OBJC_CLASS_$_NSRunLoop
+000000000001d1c8 0x0 _OBJC_CLASS_$_UIApplication
+000000000001d1d0 0x0 _OBJC_CLASS_$_NSData
+000000000001d1d8 0x0 _OBJC_CLASS_$_NSNumber
+000000000001d1e0 0x0 _OBJC_CLASS_$_UIAlertController
+000000000001d1e8 0x0 _OBJC_CLASS_$_UIAlertAction
+000000000001d1f0 0x0 _OBJC_CLASS_$_NSCharacterSet
+000000000001d1f8 0x0 _OBJC_CLASS_$_NSUUID
+000000000001d200 0x0 _OBJC_CLASS_$_NSURLSessionConfiguration
+000000000001d208 0x0 _OBJC_CLASS_$_NSURLSession
+000000000001d210 0x1d298
+000000000001d218 0x0 _OBJC_CLASS_$_NSMutableURLRequest
+000000000001d220 0x0 _OBJC_CLASS_$_NSJSONSerialization
+000000000001d228 0x0 _OBJC_CLASS_$_NSHTTPURLResponse
+000000000001d230 0x0 _OBJC_CLASS_$_NSMutableString
+000000000001d238 0x0 _OBJC_CLASS_$_NSThread
+000000000001d240 0x1d388
+Contents of (__DATA_CONST,__objc_protolist) section
+0000000000019770 0x1d3b8
+0000000000019778 0x1d418
+0000000000019780 0x1d478
+Contents of (__DATA_CONST,__objc_imageinfo) section
+  version 0
+    flags 0x40 OBJC_IMAGE_HAS_CATEGORY_CLASS_PROPERTIES
